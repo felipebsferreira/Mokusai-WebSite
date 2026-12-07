@@ -1,8 +1,8 @@
 name: Deploy to Hostinger
 
+# Automatic deploy on push disabled: the FTP secrets are not configured and
+# the site is deployed through Hostinger instead. Can still be run manually.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 jobs:
