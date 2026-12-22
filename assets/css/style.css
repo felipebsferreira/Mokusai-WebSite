@@ -410,6 +410,19 @@ h3 { font-size: 1.4rem; }
 .about-grid__media img { width: 100%; height: 100%; object-fit: cover; }
 .about-grid__media-wide { grid-column: 1 / -1; }
 .about-grid__media-wide img { max-height: 420px; }
+.about-group { margin-top: clamp(2.5rem, 2rem + 2vw, 4rem); }
+.about-group img {
+  width: 100%; height: auto;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+}
+.about-group figcaption {
+  margin-top: 0.8rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--ink-500);
+  font-style: italic;
+}
 
 /* --------------------------------- Split ----------------------------------- */
 .split {
